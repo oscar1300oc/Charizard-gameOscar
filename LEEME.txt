@@ -1,0 +1,1 @@
+Sube TODOS los archivos juntos, en la misma carpeta, a un alojamiento con HTTPS.
